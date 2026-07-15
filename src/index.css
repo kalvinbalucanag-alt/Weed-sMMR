@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { overscroll-behavior-y: none; }
+body { -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+input, textarea, pre { -webkit-user-select: text; user-select: text; }
+button { touch-action: manipulation; } /* avoids double-tap zoom delays */
+
+.safe-top { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
